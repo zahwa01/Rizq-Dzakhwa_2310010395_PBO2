@@ -1,0 +1,133 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<jasperReport xmlns="http://jasperreports.sourceforge.net/jasperreports" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://jasperreports.sourceforge.net/jasperreports http://jasperreports.sourceforge.net/xsd/jasperreport.xsd" name="laporan_data_barang" language="groovy" pageWidth="595" pageHeight="842" columnWidth="555" leftMargin="20" rightMargin="20" topMargin="20" bottomMargin="20" uuid="f9c8d7e6-a5b4-4c3d-8e2f-1a0b9c8d7e6f">
+	<queryString language="SQL">
+		<![CDATA[select * from data_barang]]>
+	</queryString>
+	<field name="Kode_Barang" class="java.lang.String"/>
+	<field name="Nama_barang" class="java.lang.String"/>
+	<field name="Kategori" class="java.lang.String"/>
+	<field name="Harga_petani" class="java.lang.String"/>
+	<field name="Harga_pengepul" class="java.lang.String"/>
+	<field name="Harga_grosir" class="java.lang.String"/>
+	<field name="Harga_konsumen" class="java.lang.String"/>
+	<background>
+		<band splitType="Stretch"/>
+	</background>
+	<title>
+		<band height="70" splitType="Stretch">
+			<staticText>
+				<reportElement x="0" y="20" width="555" height="30" uuid="b2c3d4e5-f6a7-4b8c-9d0e-1f2a3b4c5d6e"/>
+				<textElement textAlignment="Center" verticalAlignment="Middle">
+					<font size="14" isBold="true"/>
+				</textElement>
+				<text><![CDATA[LAPORAN HARGA DATA BARANG]]></text>
+			</staticText>
+		</band>
+	</title>
+	<columnHeader>
+		<band height="30" splitType="Stretch">
+			<staticText>
+				<reportElement x="0" y="0" width="60" height="30" uuid="72e0afe1-fe22-4804-a381-bda85e8324bd"/>
+				<box><pen lineWidth="1.0"/></box>
+				<textElement textAlignment="Center" verticalAlignment="Middle"><font size="8" isBold="true"/></textElement>
+				<text><![CDATA[KODE]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="60" y="0" width="100" height="30" uuid="2eb86d33-8e55-4a13-a100-787388da50bf"/>
+				<box><pen lineWidth="1.0"/></box>
+				<textElement textAlignment="Center" verticalAlignment="Middle"><font size="8" isBold="true"/></textElement>
+				<text><![CDATA[NAMA BARANG]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="160" y="0" width="75" height="30" uuid="1890b8ce-7576-406d-93dd-b0e22d15fe0a"/>
+				<box><pen lineWidth="1.0"/></box>
+				<textElement textAlignment="Center" verticalAlignment="Middle"><font size="8" isBold="true"/></textElement>
+				<text><![CDATA[KATEGORI]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="235" y="0" width="80" height="30" uuid="68d9417f-6a74-433c-8054-60e65ad33792"/>
+				<box><pen lineWidth="1.0"/></box>
+				<textElement textAlignment="Center" verticalAlignment="Middle"><font size="8" isBold="true"/></textElement>
+				<text><![CDATA[H. PETANI]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="315" y="0" width="80" height="30" uuid="0739341e-4167-4581-9187-ae15eb72d881"/>
+				<box><pen lineWidth="1.0"/></box>
+				<textElement textAlignment="Center" verticalAlignment="Middle"><font size="8" isBold="true"/></textElement>
+				<text><![CDATA[H. PENGEPUL]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="395" y="0" width="80" height="30" uuid="4341cfd1-68c3-48a2-a602-400186d4c0c9"/>
+				<box><pen lineWidth="1.0"/></box>
+				<textElement textAlignment="Center" verticalAlignment="Middle"><font size="8" isBold="true"/></textElement>
+				<text><![CDATA[H. GROSIR]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="475" y="0" width="80" height="30" uuid="7ed6c14e-6877-4ae4-a386-7bc718ef25c8"/>
+				<box><pen lineWidth="1.0"/></box>
+				<textElement textAlignment="Center" verticalAlignment="Middle"><font size="8" isBold="true"/></textElement>
+				<text><![CDATA[H. KONSUMEN]]></text>
+			</staticText>
+		</band>
+	</columnHeader>
+	<detail>
+		<band height="20" splitType="Stretch">
+			<textField>
+				<reportElement x="0" y="0" width="60" height="20" uuid="17a9cb65-f945-4d04-947d-bb7e75018c85"/>
+				<box><pen lineWidth="1.0"/></box>
+				<textElement textAlignment="Center" verticalAlignment="Middle"><font size="8"/></textElement>
+				<textFieldExpression><![CDATA[$F{Kode_Barang}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="60" y="0" width="100" height="20" uuid="4227cf33-2bef-478f-b89c-069c0399b321"/>
+				<box><pen lineWidth="1.0"/></box>
+				<textElement verticalAlignment="Middle"><font size="8"/><paragraph leftIndent="3"/></textElement>
+				<textFieldExpression><![CDATA[$F{Nama_barang}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="160" y="0" width="75" height="20" uuid="a32411fd-e3c1-4e58-9f49-dedec0703099"/>
+				<box><pen lineWidth="1.0"/></box>
+				<textElement textAlignment="Center" verticalAlignment="Middle"><font size="8"/></textElement>
+				<textFieldExpression><![CDATA[$F{Kategori}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="235" y="0" width="80" height="20" uuid="84b6e408-c677-4f0f-876b-6596d7ad7216"/>
+				<box><pen lineWidth="1.0"/></box>
+				<textElement textAlignment="Right" verticalAlignment="Middle"><font size="8"/><paragraph rightIndent="3"/></textElement>
+				<textFieldExpression><![CDATA[$F{Harga_petani}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="315" y="0" width="80" height="20" uuid="c78c9327-1feb-494b-89f2-8fdd228975aa"/>
+				<box><pen lineWidth="1.0"/></box>
+				<textElement textAlignment="Right" verticalAlignment="Middle"><font size="8"/><paragraph rightIndent="3"/></textElement>
+				<textFieldExpression><![CDATA[$F{Harga_pengepul}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="395" y="0" width="80" height="20" uuid="aad86f97-260c-4bcc-8df7-2137f1f39df8"/>
+				<box><pen lineWidth="1.0"/></box>
+				<textElement textAlignment="Right" verticalAlignment="Middle"><font size="8"/><paragraph rightIndent="3"/></textElement>
+				<textFieldExpression><![CDATA[$F{Harga_grosir}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="475" y="0" width="80" height="20" uuid="16348b84-74e8-42d7-877a-aa298355cb03"/>
+				<box><pen lineWidth="1.0"/></box>
+				<textElement textAlignment="Right" verticalAlignment="Middle"><font size="8"/><paragraph rightIndent="3"/></textElement>
+				<textFieldExpression><![CDATA[$F{Harga_konsumen}]]></textFieldExpression>
+			</textField>
+		</band>
+	</detail>
+	<summary>
+		<band height="120" splitType="Stretch">
+			<staticText>
+				<reportElement x="350" y="30" width="180" height="20" uuid="d4e5f6a7-b8c9-4d0e-1f2a-3b4c5d6e7f8a"/>
+				<textElement textAlignment="Center"/>
+				<text><![CDATA[Petugas Logistik,]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="350" y="90" width="180" height="20" uuid="e5f6a7b8-c9d0-4e1f-2a3b-4c5d6e7f8a9b"/>
+				<textElement textAlignment="Center"/>
+				<text><![CDATA[( .................................................. )]]></text>
+			</staticText>
+		</band>
+	</summary>
+</jasperReport>
